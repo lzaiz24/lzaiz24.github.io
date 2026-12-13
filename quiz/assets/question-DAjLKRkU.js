@@ -1,0 +1,1 @@
+var e=[`single`,`multiple`,`short`,`case`],t={single:`单选题`,multiple:`多选题`,short:`简答题`,case:`实务题`};function n(e){return t[e]||`未知题型`}function r(e){return e===`short`||e===`case`}function i(e,t){if(!r(e.type))return t.length===e.answer.length&&t.every(t=>e.answer.includes(t))}export{e as i,i as n,n as r,r as t};

@@ -1,0 +1,1 @@
+function e(e){let t=new Set(e.normalize(`NFKC`).match(/(?<!\d)[12]\d{3}(?!\d)/g)||[]);return t.size===1?Number(t.values().next().value):null}function t(t){return t.map((t,n)=>({item:t,index:n,year:e(t.name)})).sort((e,t)=>(e.year??1/0)-(t.year??1/0)||e.index-t.index).map(({item:e})=>e)}export{t};
